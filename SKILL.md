@@ -40,7 +40,7 @@
 
 - Jaga durasi total 1 menit 45 detik sampai 2 menit 15 detik, dan ukur durasi dari suara narasi asli sebelum mengunci rencana adegan.
 
-- Tulis judul dengan pola Di Kota Ini atau Di Dunia Ini atau Aku Tinggal di, lalu tambah Tapi, dan satu janji yang membuat orang klik.
+- Tulis judul sesuai struktur yang dipakai. Struktur A memakai pola Di Kota Ini atau Di Dunia Ini atau Aku Tinggal di, lalu tambah Tapi dan satu janji yang membuat orang klik. Struktur B memakai pola topik sebagai pertanyaan lalu larangan, contoh Kabel Listrik Jatuh? Jangan Lari!
 
 - Tulis narasi dalam Bahasa Indonesia dan siapkan subtitle Inggris yang dipotong di jeda alami suara.
 
