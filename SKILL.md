@@ -22,6 +22,10 @@
 
 - Jelaskan mekanisme dengan satu visual penjelasan yang mengubah hal tak terlihat jadi terlihat.
 
+- Cari satu analogi sehari hari untuk tiap mekanisme, seperti riak air, tali jemuran atau penguin, dan pakai dua sampai tiga analogi per episode.
+
+- Pastikan narasi mengisi video tanpa jeda mati, dengan segmen rata rata sekitar tiga detik.
+
 - Naikkan bahaya dengan menunjukkan bahwa ancamannya terlihat tenang atau biasa saja.
 
 - Beri solusi yang bisa dilakukan tubuh penonton sendiri, dan buat solusinya sedikit lucu bila memungkinkan.
@@ -29,6 +33,8 @@
 - Tutup dengan kalimat emosional yang membuat penonton merasa pulang dengan utuh lebih penting daripada terlihat keren.
 
 - Akhiri dengan kata BERSAMBUNG bila ceritanya berseri, dan jangan akhiri dengan kesimpulan datar.
+
+- Akhiri deskripsi video dengan satu pertanyaan pemancing komentar yang berhubungan dengan topik episode.
 
 ## Tulis naskah sesuai format channel
 
